@@ -72,13 +72,18 @@ nav a:hover {
 .hero-text {
   width: 42%;
 }
-.btn{
- background-color: #b58d78;
+.btn {
+  background-color: #b58d78;
   color: white;
   padding: 10px 20px;
-  font-size:bold;
+  font-size: bold;
   border-radius: 4px;
   margin-top: 20px;
+}
+
+.btn:hover {
+  background-color: black;
+  color: white;
 }
 
 .hero-text h2 {
